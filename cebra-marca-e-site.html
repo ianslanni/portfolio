@@ -50,6 +50,13 @@
     .frame-bar b{ margin-left:10px; flex:1; max-width:280px; height:16px; border-radius:6px; background:#f8f9fa; font:500 10px/16px Inter,sans-serif; color:#6c757d; padding:0 8px; overflow:hidden; white-space:nowrap; }
     .scrollbox{ overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#9aa3ad #e9ecef; }
     .scrollbox img{ display:block; width:100%; height:auto; }
+    .laptop{ position:relative; }
+    .laptop-screen{ position:relative; border-radius:18px 18px 6px 6px; padding:20px 10px 10px; background:#0b1420; border:1px solid rgba(255,255,255,.14); box-shadow:0 40px 80px -30px rgba(0,0,0,.75); }
+    .laptop-screen .scrollbox{ border-radius:8px; background:#fff; }
+    .laptop-cam{ position:absolute; top:7px; left:50%; width:6px; height:6px; margin-left:-3px; border-radius:9999px; background:#1d3447; box-shadow:inset 0 0 0 1px rgba(255,255,255,.12); }
+    .laptop-base{ position:relative; height:14px; margin:0 -3%; border-radius:2px 2px 16px 16px; background:linear-gradient(#2a3a49,#0f1a26); border:1px solid rgba(255,255,255,.12); border-top:0; box-shadow:0 30px 50px -25px rgba(0,0,0,.8); }
+    .laptop-base::before{ content:''; position:absolute; top:0; left:50%; width:18%; height:5px; transform:translateX(-50%); border-radius:0 0 8px 8px; background:#070e16; }
+    .hero-glow{ position:absolute; inset:-35% -18% -25% -18%; z-index:-1; pointer-events:none; background:radial-gradient(ellipse 50% 50% at 46% 50%, rgba(130,185,225,.38), rgba(80,135,185,.24) 45%, rgba(60,110,160,.08) 75%, transparent 100%); filter:blur(40px); }
     .phone{ border-radius:34px; padding:8px; background:#0b1420; border:1px solid rgba(255,255,255,.14); box-shadow:0 40px 80px -30px rgba(0,0,0,.75); }
     .phone .scrollbox{ border-radius:26px; background:#fff; scrollbar-width:none; }
     .phone .scrollbox::-webkit-scrollbar{ display:none; }
@@ -124,11 +131,15 @@
 
       <!-- Mockups -->
       <div class="reveal d2 relative mt-14 pb-10 md:pr-24">
-        <div class="frame">
-          <div class="frame-bar"><i></i><i></i><i></i><b>cebra.com.br</b></div>
-          <div class="scrollbox h-[260px] sm:h-[380px] lg:h-[560px]">
-            <img src="assets/cebra/home-desktop.webp" alt="Página inicial redesenhada da CEBRA em desktop" fetchpriority="high" />
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="laptop">
+          <div class="laptop-screen">
+            <span class="laptop-cam" aria-hidden="true"></span>
+            <div class="scrollbox h-[260px] sm:h-[380px] lg:h-[560px]">
+              <img src="assets/cebra/home-desktop.webp" alt="Página inicial redesenhada da CEBRA em desktop" fetchpriority="high" />
+            </div>
           </div>
+          <div class="laptop-base" aria-hidden="true"></div>
         </div>
         <div class="phone absolute right-0 bottom-0 w-[112px] sm:w-[170px] lg:w-[230px]">
           <div class="scrollbox h-[220px] sm:h-[340px] lg:h-[460px]">
@@ -177,7 +188,7 @@
             <p class="mt-4 text-[#c8d8e8] text-base leading-relaxed" data-en="Eight filter groups, from voltage to certification, narrow the list. Up to 4 models can go side by side in the comparator.">Oito grupos de filtro, de tensão a certificação, estreitam a lista. Até 4 modelos podem ir lado a lado no comparador.</p>
           </div>
           <div class="reveal d1 bg-[#1d3447] rounded-2xl p-3 sm:p-4">
-            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/catalog-desktop.webp" alt="Catálogo de produtos com filtros" loading="lazy" /></div>
+            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/catalog-grid.webp" alt="Catálogo de produtos: filtros avançados à esquerda e grade de cartões de produto" loading="lazy" /></div>
           </div>
         </div>
         <div class="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-6 lg:gap-12 items-center">
