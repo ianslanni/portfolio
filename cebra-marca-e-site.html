@@ -56,6 +56,7 @@
     .laptop-cam{ position:absolute; top:7px; left:50%; width:6px; height:6px; margin-left:-3px; border-radius:9999px; background:#1d3447; box-shadow:inset 0 0 0 1px rgba(255,255,255,.12); }
     .laptop-base{ position:relative; height:14px; margin:0 -3%; border-radius:2px 2px 16px 16px; background:linear-gradient(#2a3a49,#0f1a26); border:1px solid rgba(255,255,255,.12); border-top:0; box-shadow:0 30px 50px -25px rgba(0,0,0,.8); }
     .laptop-base::before{ content:''; position:absolute; top:0; left:50%; width:18%; height:5px; transform:translateX(-50%); border-radius:0 0 8px 8px; background:#070e16; }
+    main{ overflow-x:clip; }
     .hero-glow{ position:absolute; inset:-35% -18% -25% -18%; z-index:-1; pointer-events:none; background:radial-gradient(ellipse 50% 50% at 46% 50%, rgba(130,185,225,.38), rgba(80,135,185,.24) 45%, rgba(60,110,160,.08) 75%, transparent 100%); filter:blur(40px); }
     .phone{ border-radius:34px; padding:8px; background:#0b1420; border:1px solid rgba(255,255,255,.14); box-shadow:0 40px 80px -30px rgba(0,0,0,.75); }
     .phone .scrollbox{ border-radius:26px; background:#fff; scrollbar-width:none; }
@@ -136,14 +137,14 @@
           <div class="laptop-screen">
             <span class="laptop-cam" aria-hidden="true"></span>
             <div class="scrollbox h-[260px] sm:h-[380px] lg:h-[560px]">
-              <img src="assets/cebra/home-desktop.webp" alt="Página inicial redesenhada da CEBRA em desktop" fetchpriority="high" />
+              <img src="assets/cebra/hero-desktop.webp" alt="Página inicial redesenhada da CEBRA em desktop" fetchpriority="high" />
             </div>
           </div>
           <div class="laptop-base" aria-hidden="true"></div>
         </div>
         <div class="phone absolute right-0 bottom-0 w-[112px] sm:w-[170px] lg:w-[230px]">
           <div class="scrollbox h-[220px] sm:h-[340px] lg:h-[460px]">
-            <img src="assets/cebra/home-mobile.webp" alt="Página inicial da CEBRA em mobile" />
+            <img src="assets/cebra/hero-mobile.webp" alt="Página inicial da CEBRA em mobile" />
           </div>
         </div>
       </div>
@@ -163,7 +164,7 @@
         </div>
         <div class="bg-[#1d3447] p-7 flex flex-col gap-2">
           <span class="text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="Tools">Ferramentas</span>
-          <p class="font-serif font-bold text-lg leading-snug">Figma - Replit</p>
+          <p class="font-serif font-bold text-lg leading-snug">Replit + Figma</p>
           <p class="text-[#c8d8e8] text-sm leading-relaxed" data-en="UI kit on a Bootstrap grid">UI kit sobre grid Bootstrap</p>
         </div>
         <div class="bg-[#1d3447] p-7 flex flex-col gap-2">
@@ -178,17 +179,17 @@
     <section id="s2" class="mt-24 lg:mt-32 max-w-[1200px] mx-auto">
       <span class="reveal block text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="2 - The result">2 - O resultado</span>
       <h2 class="reveal mt-4 font-serif font-bold text-3xl lg:text-4xl leading-snug max-w-2xl" data-en="What changed on the site">O que mudou no site</h2>
-      <p class="reveal mt-5 text-[#c8d8e8] text-base leading-relaxed max-w-2xl" data-en="The old site listed products and left all the choosing to the visitor. On the new one, people can start from the product type or from the application, filter by spec and ask for a quote right from the model card.">O site antigo listava os produtos e deixava todo o trabalho de escolha para o visitante. No novo, quem chega pode entrar pelo tipo de produto ou pela aplicação, filtrar por especificação e pedir orçamento direto no cartão do modelo.</p>
+      <p class="reveal mt-5 text-[#c8d8e8] text-base leading-relaxed max-w-2xl" data-en="The old site listed products and left all the choosing to the visitor. On the new one, people can start from the product type or from the application, filter by spec and ask for a quote right from the model card.">O site antigo listava os produtos e deixava todo o trabalho de escolha para o visitante. No novo, quem chega pode entrar pelo tipo de produto ou pela aplicação, filtrar por especificação e pedir orçamento direto no card do modelo.</p>
 
       <div class="mt-12 flex flex-col gap-12 lg:gap-16">
         <div class="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-6 lg:gap-12 items-center">
           <div class="reveal">
             <span class="text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="Catalog">Catálogo</span>
-            <h3 class="mt-3 font-serif font-bold text-xl lg:text-2xl leading-snug" data-en="Spec filters, a comparator and a quote button on every card">Filtros por especificação, comparador e orçamento em cada cartão</h3>
+            <h3 class="mt-3 font-serif font-bold text-xl lg:text-2xl leading-snug" data-en="Spec filters, a comparator and a quote button on every card">Filtros por especificação, comparador e orçamento em cada card</h3>
             <p class="mt-4 text-[#c8d8e8] text-base leading-relaxed" data-en="Eight filter groups, from voltage to certification, narrow the list. Up to 4 models can go side by side in the comparator.">Oito grupos de filtro, de tensão a certificação, estreitam a lista. Até 4 modelos podem ir lado a lado no comparador.</p>
           </div>
           <div class="reveal d1 bg-[#1d3447] rounded-2xl p-3 sm:p-4">
-            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/catalog-grid.webp" alt="Catálogo de produtos: filtros avançados à esquerda e grade de cartões de produto" loading="lazy" /></div>
+            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/catalog-card.webp" alt="Catálogo de produtos: filtros avançados à esquerda, grade de cards de produto e barra de comparação fixa embaixo" loading="lazy" /></div>
           </div>
         </div>
         <div class="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-6 lg:gap-12 items-center">
@@ -198,17 +199,17 @@
             <p class="mt-4 text-[#c8d8e8] text-base leading-relaxed" data-en="Four compliance badges come before the technical table, which brings together 11 parameters.">Quatro selos de conformidade aparecem antes da tabela técnica, que reúne 11 parâmetros.</p>
           </div>
           <div class="reveal d1 bg-[#1d3447] rounded-2xl p-3 sm:p-4">
-            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/product-desktop.webp" alt="Página de produto" loading="lazy" /></div>
+            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/product-card.webp" alt="Página de produto: título, selos de conformidade e tabela de especificações" loading="lazy" /></div>
           </div>
         </div>
         <div class="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-6 lg:gap-12 items-center">
           <div class="reveal">
             <span class="text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="Segments">Segmentos</span>
-            <h3 class="mt-3 font-serif font-bold text-xl lg:text-2xl leading-snug" data-en="Six pages that group products by application area">Seis páginas que organizam os produtos por área de aplicação</h3>
+            <h3 class="mt-3 font-serif font-bold text-xl lg:text-2xl leading-snug" data-en="Pages by application segment">Páginas por segmento de aplicação</h3>
             <p class="mt-4 text-[#c8d8e8] text-base leading-relaxed" data-en="From industrial automation to medical, each segment explains the challenges of its field and then recommends products.">Da automação industrial ao médico-hospitalar, cada segmento explica os desafios da área e depois recomenda produtos.</p>
           </div>
           <div class="reveal d1 bg-[#1d3447] rounded-2xl p-3 sm:p-4">
-            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/segments-desktop.webp" alt="Página de segmentos" loading="lazy" /></div>
+            <div class="crop rounded-xl aspect-[16/10]"><img src="assets/cebra/segment-card.webp" alt="Página do segmento Automação Industrial, com desafios e soluções" loading="lazy" /></div>
           </div>
         </div>
       </div>
@@ -226,7 +227,7 @@
         </div>
         <div class="reveal d2 flex flex-col gap-3">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></span>
-          <h3 class="font-serif font-bold text-lg leading-snug" data-en="A quote from any card">Orçamento a partir de qualquer cartão</h3>
+          <h3 class="font-serif font-bold text-lg leading-snug" data-en="A quote from any card">Orçamento a partir de qualquer card</h3>
           <p class="text-[#c8d8e8] text-sm leading-relaxed" data-en="The “Request quote” button sits on every model in the catalog, so nobody has to go back to the menu to contact CEBRA.">O botão “Solicitar orçamento” aparece em cada modelo do catálogo, então ninguém precisa voltar ao menu para falar com a CEBRA.</p>
         </div>
       </div>
@@ -235,18 +236,19 @@
     <!-- ============ 03 CONTEXT ============ -->
     <section id="s3" class="mt-24 lg:mt-32 max-w-[1200px] mx-auto">
       <span class="reveal block text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="3 - Context &amp; challenge">3 - Contexto e desafio</span>
-      <div class="max-w-3xl">
-        <h2 class="reveal mt-4 font-serif font-bold text-3xl lg:text-4xl leading-snug" data-en="A company with 36 years of engineering and a website that did not show it">Uma empresa com 36 anos de engenharia e um site que não mostrava isso</h2>
-        <p class="reveal mt-6 text-[#c8d8e8] text-base leading-relaxed" data-en="CEBRA has designed and built switching power supplies, DC/DC converters, chargers and inverters since 1990. It makes its own transformers and inductors, tests every unit that leaves the factory and has held ISO 9001 certification since 1999.">A CEBRA projeta e fabrica fontes chaveadas, conversores CC/CC, carregadores e inversores desde 1990. A empresa produz os próprios transformadores e indutores, testa cada unidade que sai da fábrica e tem certificação ISO 9001 desde 1999.</p>
-        <p class="reveal mt-4 text-[#c8d8e8] text-base leading-relaxed" data-en="The old website did not reflect that maturity. It worked like a static catalog, with no way to search +1,300 models by application, generic calls to action and an uneven mobile version.">O site antigo não refletia essa maturidade. Ele funcionava como um catálogo estático, sem nenhum jeito de buscar pela aplicação entre mais de 1.300 modelos, com chamadas genéricas e uma versão para celular irregular.</p>
+      <div class="mt-4 grid lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] gap-10 lg:gap-14 items-start">
+        <div>
+          <h2 class="reveal mt-4 font-serif font-bold text-3xl lg:text-4xl leading-snug" data-en="The experience of a company that has been manufacturing for +35 years needed to show on the site">A experiência de quem fabrica há +35 anos precisava aparecer no site</h2>
+          <p class="reveal mt-6 text-[#c8d8e8] text-base leading-relaxed" data-en="CEBRA has designed and built switching power supplies, DC/DC converters, chargers and inverters since 1990. It makes its own transformers and inductors, tests every unit that leaves the factory and has held ISO 9001 certification since 1999.">A CEBRA projeta e fabrica fontes chaveadas, conversores CC/CC, carregadores e inversores desde 1990. A empresa produz os próprios transformadores e indutores, testa cada unidade que sai da fábrica e tem certificação ISO 9001 desde 1999.</p>
+          <p class="reveal mt-4 text-[#c8d8e8] text-base leading-relaxed" data-en="The old website did not reflect that maturity. It worked like a static catalog, with no way to search +1,300 models by application, generic calls to action and an uneven mobile version.">O site antigo não refletia essa maturidade. Ele funcionava como um catálogo estático, sem nenhum jeito de buscar pela aplicação entre mais de 1.300 modelos, com chamadas genéricas e uma versão para celular irregular.</p>
+        </div>
+        <figure class="reveal d1 bg-[#1d3447] rounded-2xl p-7 lg:p-10 border-l-4 border-orange lg:mt-12">
+          <figcaption class="text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="The design question">A pergunta de design</figcaption>
+          <blockquote class="mt-4 font-serif font-bold text-xl lg:text-2xl leading-snug" data-en="How can we help technical professionals find the right power supply among +1,300 models and, at the same time, reinforce CEBRA’s authority?">Como ajudar profissionais técnicos a encontrar a fonte certa entre +1.300 modelos e, ao mesmo tempo, reforçar a autoridade da CEBRA?</blockquote>
+        </figure>
       </div>
 
-      <figure class="reveal mt-14 bg-[#1d3447] rounded-2xl p-8 lg:p-12 border-l-4 border-orange">
-        <figcaption class="text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="The design question">A pergunta de design</figcaption>
-        <blockquote class="mt-4 font-serif font-bold text-2xl lg:text-3xl leading-snug max-w-4xl" data-en="How can we help technical professionals find the right power supply among +1,300 models and, at the same time, reinforce CEBRA’s authority?">Como ajudar profissionais técnicos a encontrar a fonte certa entre +1.300 modelos e, ao mesmo tempo, reforçar a autoridade da CEBRA?</blockquote>
-      </figure>
-
-      <div class="mt-4 grid md:grid-cols-3 gap-4">
+      <div class="mt-14 grid md:grid-cols-3 gap-4">
         <div class="reveal bg-[#152b3e] rounded-xl p-7 flex flex-col gap-3">
           <span class="text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="Constraint 1">Restrição 1</span>
           <h3 class="font-serif font-bold text-lg leading-snug" data-en="Built to order">Produção sob medida</h3>
@@ -287,7 +289,7 @@
           <p class="mt-3 mb-6 text-[#c8d8e8] text-sm leading-relaxed" data-en="Compares suppliers. Wants reliable delivery, certifications, traceability and a quick quote.">Compara fornecedores. Quer garantia de entrega, certificações, rastreabilidade e um orçamento rápido.</p>
           <div class="mt-auto pt-5 border-t border-white/10">
             <span class="text-orange text-xs uppercase tracking-widest font-medium" data-en="Decision">Decisão</span>
-            <p class="mt-2 text-white text-sm leading-relaxed" data-en="I put the company’s numbers and ISO 9001 at the top of the home page and a quote button on every model card.">Coloquei os números da empresa e a ISO 9001 no topo da home e um botão de orçamento em cada cartão de modelo.</p>
+            <p class="mt-2 text-white text-sm leading-relaxed" data-en="I put the company’s numbers and ISO 9001 at the top of the home page and a quote button on every model card.">Coloquei os números da empresa e a ISO 9001 no topo da home e um botão de orçamento em cada card de modelo.</p>
           </div>
         </article>
         <article class="reveal d2 bg-[#1d3447] rounded-2xl p-7 flex flex-col">
@@ -312,7 +314,7 @@
     <!-- ============ 05 INFORMATION ARCHITECTURE ============ -->
     <section id="s5" class="mt-24 lg:mt-32 max-w-[1200px] mx-auto">
       <span class="reveal block text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="5 - Information architecture">5 - Arquitetura da informação</span>
-      <h2 class="reveal mt-4 font-serif font-bold text-3xl lg:text-4xl leading-snug max-w-3xl" data-en="Two paths to the same product">Dois caminhos para chegar ao mesmo produto</h2>
+      <h2 class="reveal mt-4 font-serif font-bold text-3xl lg:text-4xl leading-snug max-w-3xl" data-en="How visitors get to a product">Como o visitante chega ao produto</h2>
       <p class="reveal mt-5 text-[#c8d8e8] text-base leading-relaxed max-w-2xl" data-en="People who know what they need go straight to the technical catalog. People who know the problem but not the product start from the application segments. Both paths lead to the same models.">Quem já sabe o que precisa vai direto ao catálogo técnico. Quem conhece o problema, mas ainda não sabe qual produto resolve, começa pelos segmentos de aplicação. Os dois caminhos levam aos mesmos modelos.</p>
 
       <!-- Sitemap -->
@@ -342,14 +344,14 @@
           <li class="reveal d1 bg-[#152b3e] rounded-xl p-6"><div class="flex items-start justify-between"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" /></svg></span><span class="text-[#8aafc8] text-xs font-medium tabular-nums" aria-hidden="true">2</span></div><p class="mt-3 font-serif font-bold" data-en="Filter">Filtrar</p><p class="mt-2 text-[#c8d8e8] text-sm leading-relaxed" data-en="By type, segment, power and outputs, with counters that update instantly.">Por tipo, segmento, potência e saídas, com contadores que atualizam na hora.</p></li>
           <li class="reveal d2 bg-[#152b3e] rounded-xl p-6"><div class="flex items-start justify-between"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></svg></span><span class="text-[#8aafc8] text-xs font-medium tabular-nums" aria-hidden="true">3</span></div><p class="mt-3 font-serif font-bold" data-en="Evaluate">Avaliar</p><p class="mt-2 text-[#c8d8e8] text-sm leading-relaxed" data-en="On the product page, with badges, a spec table and documents.">Na página do produto, com selos, tabela técnica e documentos.</p></li>
           <li class="reveal d3 bg-[#152b3e] rounded-xl p-6"><div class="flex items-start justify-between"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3" /> <circle cx="6" cy="6" r="3" /> <path d="M13 6h3a2 2 0 0 1 2 2v7" /> <path d="M11 18H8a2 2 0 0 1-2-2V9" /></svg></span><span class="text-[#8aafc8] text-xs font-medium tabular-nums" aria-hidden="true">4</span></div><p class="mt-3 font-serif font-bold" data-en="Compare">Comparar</p><p class="mt-2 text-[#c8d8e8] text-sm leading-relaxed" data-en="If needed, put up to 4 models side by side.">Se quiser, o visitante coloca até 4 modelos lado a lado.</p></li>
-          <li class="reveal d3 bg-[#1d3447] rounded-xl p-6 ring-1 ring-inset ring-orange/40"><div class="flex items-start justify-between"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></span><span class="text-[#8aafc8] text-xs font-medium tabular-nums" aria-hidden="true">5</span></div><p class="mt-3 font-serif font-bold" data-en="Request quote">Solicitar orçamento</p><p class="mt-2 text-[#c8d8e8] text-sm leading-relaxed" data-en="Right from the model card, without going back to the menu.">Direto do cartão do modelo, sem voltar ao menu.</p></li>
+          <li class="reveal d3 bg-[#1d3447] rounded-xl p-6 ring-1 ring-inset ring-orange/40"><div class="flex items-start justify-between"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></span><span class="text-[#8aafc8] text-xs font-medium tabular-nums" aria-hidden="true">5</span></div><p class="mt-3 font-serif font-bold" data-en="Request quote">Solicitar orçamento</p><p class="mt-2 text-[#c8d8e8] text-sm leading-relaxed" data-en="Right from the model card, without going back to the menu.">Direto do card do modelo, sem voltar ao menu.</p></li>
         </ol>
       </div>
 
       <!-- Catalog -->
       <div class="mt-16 grid lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-10 items-center">
         <div class="reveal flex flex-col gap-5">
-          <h3 class="font-serif font-bold text-xl" data-en="Eight filter groups that are easy to scan">Oito grupos de filtro, fáceis de escanear</h3>
+          <h3 class="font-serif font-bold text-xl" data-en="Catalog filters">Filtros do catálogo</h3>
           <p class="text-[#c8d8e8] text-sm leading-relaxed" data-en="I used sliders for numeric values, checkboxes for categories and removable tags to show what is active. A counter shows how many models remain after each filter.">Usei sliders para valores numéricos, caixas de seleção para categorias e tags removíveis para mostrar o que está ativo. Um contador indica quantos modelos sobram a cada filtro.</p>
           <div class="flex flex-wrap gap-2">
             <span class="bg-[#1d3447] text-[#c8d8e8] text-xs font-medium px-3 py-1.5 rounded-full" data-en="type">tipo</span>
@@ -365,7 +367,7 @@
         <div class="reveal d1">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><b>cebra.com.br/produtos</b></div>
-            <div class="scrollbox h-[380px] lg:h-[520px]"><img src="assets/cebra/catalog-desktop.webp" alt="Página de catálogo com filtros avançados, tags ativas e cartões de produto" loading="lazy" /></div>
+            <div class="scrollbox h-[380px] lg:h-[520px]"><img src="assets/cebra/catalog-desktop.webp" alt="Página de catálogo com filtros avançados, tags ativas e cards de produto" loading="lazy" /></div>
           </div>
           <p class="mt-3 text-[#7f9db0] text-xs" data-en="↕ Scroll inside the frame to see the whole page">↕ Role dentro da moldura para ver a página inteira</p>
         </div>
@@ -380,15 +382,15 @@
     <!-- ============ 06 DESIGN SYSTEM ============ -->
     <section id="s6" class="mt-24 lg:mt-32 max-w-[1200px] mx-auto">
       <span class="reveal block text-[#8aafc8] text-xs uppercase tracking-widest font-medium" data-en="6 - Design system">6 - Design system</span>
-      <h2 class="reveal mt-4 font-serif font-bold text-3xl lg:text-4xl leading-snug max-w-3xl" data-en="One kit, from brand colours to catalog components">Um só kit, das cores da marca aos componentes do catálogo</h2>
-      <p class="reveal mt-5 text-[#c8d8e8] text-base leading-relaxed max-w-2xl" data-en="I built the design system on a Bootstrap-style grid to make the hand-off to development easier. It covers buttons, badges, forms, cards, tabs, filters and the comparator.">Montei o design system sobre um grid no estilo Bootstrap para facilitar a entrega ao desenvolvimento. Ele reúne botões, badges, formulários, cartões, abas, filtros e o comparador.</p>
+      <h2 class="reveal mt-4 font-serif font-bold text-3xl lg:text-4xl leading-snug max-w-3xl" data-en="Colours, fonts and components">Cores, fontes e componentes</h2>
+      <p class="reveal mt-5 text-[#c8d8e8] text-base leading-relaxed max-w-2xl" data-en="I built the design system on a Bootstrap-style grid to make the hand-off to development easier. It covers buttons, badges, forms, cards, tabs, filters and the comparator.">Montei o design system sobre um grid no estilo Bootstrap para facilitar a entrega ao desenvolvimento. Ele reúne botões, badges, formulários, cards, abas, filtros e o comparador.</p>
 
       <span class="reveal block text-[#8aafc8] text-xs uppercase tracking-widest font-medium mt-16" data-en="Foundations">Fundações</span>
       <p class="reveal mt-3 text-[#c8d8e8] text-sm leading-relaxed max-w-2xl" data-en="The interface uses the tokens from CEBRA’s visual identity. Blue organises the content, and orange is saved for the main actions, like asking for a quote.">A interface usa os tokens da identidade visual da CEBRA. O azul organiza o conteúdo, e o laranja fica reservado para as ações principais, como pedir orçamento.</p>
       <div class="mt-8 grid lg:grid-cols-2 gap-4">
         <div class="reveal bg-[#1d3447] rounded-2xl p-7 lg:p-8 flex flex-col gap-6">
           <div>
-            <h3 class="font-serif font-bold text-xl" data-en="A palette taken from the factory floor">Uma paleta tirada do chão de fábrica</h3>
+            <h3 class="font-serif font-bold text-xl" data-en="Colour palette">Paleta de cores</h3>
             <p class="mt-3 text-[#c8d8e8] text-sm leading-relaxed" data-en="Deep blue says seriousness and industry. Orange is the colour factories use to signal caution, so it only appears on quote and contact buttons.">O azul profundo transmite seriedade e indústria. O laranja é a cor que as fábricas usam para sinalizar atenção, por isso aparece só nos botões de orçamento e contato.</p>
           </div>
           <div>
@@ -410,7 +412,7 @@
 
         <div class="reveal d1 bg-[#1d3447] rounded-2xl p-7 lg:p-8 flex flex-col gap-6">
           <div>
-            <h3 class="font-serif font-bold text-xl" data-en="Three fonts, each with a job">Três fontes, cada uma com um papel</h3>
+            <h3 class="font-serif font-bold text-xl" data-en="Typography">Tipografia</h3>
             <p class="mt-3 text-[#c8d8e8] text-sm leading-relaxed" data-en="A heavy geometric sans for headings, a neutral sans for running text and a monospaced face for technical data, which echoes the spec label on the products.">Uma sans geométrica e encorpada nos títulos, uma sans neutra nos textos corridos e uma monoespaçada nos dados técnicos, que lembra a etiqueta de especificação dos produtos.</p>
           </div>
           <div class="rounded-xl bg-white text-[#212529] p-6 flex flex-col gap-5 flex-1">
@@ -510,11 +512,11 @@
         <!-- HOME -->
         <div id="p-home" class="panel" role="tabpanel" aria-labelledby="t-home" tabindex="0">
           <div class="grid lg:grid-cols-[minmax(0,1fr)_240px] gap-8 items-start">
-            <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><b>cebra.com.br</b></div><div class="scrollbox h-[380px] lg:h-[560px]"><img src="assets/cebra/home-desktop.webp" alt="Home da CEBRA, desktop" loading="lazy" /></div></div>
-            <div class="phone w-[240px] mx-auto"><div class="scrollbox h-[480px] lg:h-[574px]"><img src="assets/cebra/home-mobile.webp" alt="Home da CEBRA, mobile" loading="lazy" /></div></div>
+            <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><b>cebra.com.br</b></div><div class="scrollbox h-[380px] lg:h-[560px]"><img src="assets/cebra/hero-desktop.webp" alt="Home da CEBRA, desktop" loading="lazy" /></div></div>
+            <div class="phone w-[240px] mx-auto"><div class="scrollbox h-[480px] lg:h-[574px]"><img src="assets/cebra/hero-mobile.webp" alt="Home da CEBRA, mobile" loading="lazy" /></div></div>
           </div>
           <ul class="mt-8 grid md:grid-cols-3 gap-4">
-            <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="Numbers and certifications up top">Números e certificações no topo</b><span class="block mt-2" data-en="The 36 years in business, 30+ countries served and ISO 9001 appear right in the first fold.">Os 36 anos de mercado, os mais de 30 países atendidos e a ISO 9001 aparecem logo na primeira dobra.</span></li>
+            <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="Numbers and certifications up top">Números e certificações no topo</b><span class="block mt-2" data-en="The +35 years in business, 30+ countries served and ISO 9001 appear right in the first fold.">Os +35 anos de mercado, os mais de 30 países atendidos e a ISO 9001 aparecem logo na primeira dobra.</span></li>
             <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4.1 12 6" /> <path d="m5.1 8-2.9-.8" /> <path d="m6 12-1.9 2" /> <path d="M7.2 2.2 8 5.1" /> <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="Two buttons with different jobs">Dois botões com papéis diferentes</b><span class="block mt-2" data-en="The orange one, “Consult engineering”, leads to custom projects. The outlined one, “Explore catalog”, is for browsing.">O laranja, “Consultar engenharia”, leva a projetos sob medida. O de contorno, “Explorar catálogo”, serve para quem quer navegar.</span></li>
             <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="Segments before categories">Segmentos antes das categorias</b><span class="block mt-2" data-en="Engineers tend to think in applications. For anyone who cannot find their segment, a banner leads straight to contact.">Engenheiros costumam pensar na aplicação. Para quem não encontra o próprio segmento, um banner leva direto ao contato.</span></li>
           </ul>
@@ -527,7 +529,7 @@
           </div>
           <ul class="mt-8 grid md:grid-cols-3 gap-4">
             <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="Filters with counters">Filtros com contadores</b><span class="block mt-2" data-en="Each filter shows how many models remain, and active tags sit above the grid so they can be removed in one click.">Cada filtro mostra quantos modelos restam, e as tags ativas ficam acima da grade e podem ser removidas com um clique.</span></li>
-            <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 19a4 4 0 0 0-8 0" /> <path d="M16 10h2" /> <path d="M16 14h2" /> <circle cx="9" cy="12" r="3" /> <rect x="2" y="5" width="20" height="14" rx="2" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="A card with the essentials">Cartão com o essencial</b><span class="block mt-2" data-en="Code, power and number of outputs, plus the “See details” and “Request quote” buttons.">Código, potência e número de saídas, mais os botões “Ver detalhes” e “Solicitar orçamento”.</span></li>
+            <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 19a4 4 0 0 0-8 0" /> <path d="M16 10h2" /> <path d="M16 14h2" /> <circle cx="9" cy="12" r="3" /> <rect x="2" y="5" width="20" height="14" rx="2" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="A card with the essentials">Card com o essencial</b><span class="block mt-2" data-en="Code, power and number of outputs, plus the “See details” and “Request quote” buttons.">Código, potência e número de saídas, mais os botões “Ver detalhes” e “Solicitar orçamento”.</span></li>
             <li class="bg-[#1d3447] rounded-xl p-6 text-sm leading-relaxed text-[#c8d8e8]"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1" /> <rect width="7" height="7" x="14" y="3" rx="1" /> <rect width="7" height="7" x="14" y="14" rx="1" /> <rect width="7" height="7" x="3" y="14" rx="1" /></svg></span><b class="block mt-2 font-serif text-white text-base" data-en="Grid, list and comparator">Grade, lista e comparador</b><span class="block mt-2" data-en="You can switch between grid and list, and a sticky bar holds up to 4 models to compare.">Dá para alternar entre grade e lista, e uma barra fixa guarda até 4 modelos para comparar.</span></li>
           </ul>
         </div>
@@ -605,7 +607,7 @@
               <thead class="text-[#8aafc8] text-xs uppercase tracking-widest"><tr><th class="font-medium" data-en="Hypothesis">Hipótese</th><th class="font-medium" data-en="How to measure">Como medir</th></tr></thead>
               <tbody class="text-[#c8d8e8]">
                 <tr><td data-en="Filters cut the time it takes to reach a product page.">Os filtros reduzem o tempo até a página do produto.</td><td data-en="Time to first product view, by session">Tempo até a 1ª visita a produto, por sessão</td></tr>
-                <tr><td data-en="The quote button on the card increases requests.">O botão de orçamento no cartão aumenta os pedidos.</td><td data-en="Quote-form submissions, before × after">Envios do formulário de orçamento, antes × depois</td></tr>
+                <tr><td data-en="The quote button on the card increases requests.">O botão de orçamento no card aumenta os pedidos.</td><td data-en="Quote-form submissions, before × after">Envios do formulário de orçamento, antes × depois</td></tr>
                 <tr><td data-en="Segment pages bring visits from organic search.">As páginas de segmento trazem visitas pela busca orgânica.</td><td data-en="Impressions and clicks on long-tail queries">Impressões e cliques em buscas de cauda longa</td></tr>
               </tbody>
             </table>

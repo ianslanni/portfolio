@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "build": "tailwindcss -i src/input.css -o assets/styles.css --minify",
-    "watch": "tailwindcss -i src/input.css -o assets/styles.css --watch"
+    "watch": "tailwindcss -i src/input.css -o assets/styles.css --watch",
+    "deploy": "bash deploy.sh",
+    "dev": "bash dev.sh"
   },
   "repository": {
     "type": "git",
