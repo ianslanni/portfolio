@@ -50,6 +50,7 @@
     .frame-bar b{ margin-left:10px; flex:1; max-width:280px; height:16px; border-radius:6px; background:#f8f9fa; font:500 10px/16px Inter,sans-serif; color:#6c757d; padding:0 8px; overflow:hidden; white-space:nowrap; }
     .scrollbox{ overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#9aa3ad #e9ecef; }
     .scrollbox img{ display:block; width:100%; height:auto; }
+    .demo-video{ display:block; width:100%; height:auto; aspect-ratio:1280/790; background:#fff; }
     .laptop{ position:relative; }
     .laptop-screen{ position:relative; border-radius:18px 18px 6px 6px; padding:20px 10px 10px; background:#0b1420; border:1px solid rgba(255,255,255,.14); box-shadow:0 40px 80px -30px rgba(0,0,0,.75); }
     .laptop-screen .scrollbox{ border-radius:8px; background:#fff; }
@@ -367,9 +368,12 @@
         <div class="reveal d1">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><b>cebra.com.br/produtos</b></div>
-            <div class="scrollbox h-[380px] lg:h-[520px]"><img src="assets/cebra/catalog-desktop.webp" alt="Página de catálogo com filtros avançados, tags ativas e cards de produto" loading="lazy" /></div>
+            <video class="demo-video" autoplay loop muted playsinline preload="metadata" poster="assets/cebra/filtros-catalogo-poster.webp" role="img" aria-label="Animação do catálogo: o usuário marca filtros de número de saídas, aplica e seleciona produtos para a barra do comparador">
+              <source src="assets/cebra/filtros-catalogo.webm" type="video/webm" />
+              <source src="assets/cebra/filtros-catalogo.mp4" type="video/mp4" />
+            </video>
           </div>
-          <p class="mt-3 text-[#7f9db0] text-xs" data-en="↕ Scroll inside the frame to see the whole page">↕ Role dentro da moldura para ver a página inteira</p>
+          <p class="mt-3 text-[#7f9db0] text-xs" data-en="Filters and comparator in use">Filtros e comparador em uso</p>
         </div>
       </div>
 
@@ -665,6 +669,15 @@
   <script>
     (function(){
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      document.querySelectorAll('.demo-video').forEach(function(v){
+        if (reduce) { v.removeAttribute('autoplay'); v.pause(); return; }
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function(es){
+            es.forEach(function(e){ if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function(){}); } else { v.pause(); } });
+          }, { threshold: .25 }).observe(v);
+        }
+      });
 
       var bar = document.getElementById('progress');
       function onScroll(){
